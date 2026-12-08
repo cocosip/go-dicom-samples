@@ -1,8 +1,8 @@
-github.com/cocosip/go-dicom v0.9.0 h1:JJiu++nFjtFRwDcos6V43/pHuNbYpSByaxx8n0AjmfQ=
-github.com/cocosip/go-dicom v0.9.0/go.mod h1:+ZBcs9YnXO2J8llqZub4UITVoO5UkfUA4H4gakXf9dI=
-github.com/cocosip/go-dicom-codecs v0.9.0 h1:MqyUokNZrh314V8kEWWanvJKbvR0zeXPAvD9HGSbsd0=
-github.com/cocosip/go-dicom-codecs v0.9.0/go.mod h1:UBvzab9cYQHJRfiSV61ODel+0Wjh4ILoKkbAIMh4S8M=
+github.com/cocosip/go-dicom v1.2.2 h1:am/sBraRM5jngnDp+B0AwiGICpnnF/BWN9o6SIiEAXk=
+github.com/cocosip/go-dicom v1.2.2/go.mod h1:NSkxvEOlMXy1Fv9m3FloN1jNIdcXNP7wGT3a2nwLDzE=
+github.com/cocosip/go-dicom-codecs v1.2.2 h1:BRhcj4hepuBrNNf4HfEVD3tzDH18bRl7stRINjaUhl0=
+github.com/cocosip/go-dicom-codecs v1.2.2/go.mod h1:wEp7+W0CCCVmWaARuF00TgnvPw+sZWkgL7mTojVr3+U=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
 github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
-golang.org/x/text v0.43.0 h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=
-golang.org/x/text v0.43.0/go.mod h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s=
+golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
+golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=

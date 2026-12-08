@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/cocosip/go-dicom/pkg/dicom/codec"
 	"github.com/cocosip/go-dicom/pkg/dicom/transfer"
-	"github.com/cocosip/go-dicom/pkg/imaging/codec"
 )
 
 // transferSyntaxAliases maps the short names used by the transfer package
