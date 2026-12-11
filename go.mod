@@ -3,8 +3,8 @@ module github.com/cocosip/go-dicom-samples
 go 1.26.0
 
 require (
-	github.com/cocosip/go-dicom v1.2.2
-	github.com/cocosip/go-dicom-codecs v1.2.2
+	github.com/cocosip/go-dicom v1.2.3
+	github.com/cocosip/go-dicom-codecs v1.2.3
 )
 
 require (
